@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Profil Mahasiswa Informatika</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #7cb1e0;
+        }
+
+        /* NAVBAR */
+        .navbar {
+            background-color: #2c3e50;
+            padding: 15px;
+            text-align: center;
+        }
+
+        .navbar a {
+            color: white;
+            margin: 0 15px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .navbar a:hover {
+            color: #1abc9c;
+        }
+
+        /* CONTAINER */
+        .container {
+            padding: 20px;
+        }
+
+        /* SECTION UMUM */
+        .section {
+            margin-bottom: 40px;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+        }
+
+        /* HOME (BIRU POLOS) */
+        #home {
+            background-color: #2c3e50;
+            /* biru polos */
+            color: white;
+            text-align: center;
+        }
+
+        /* PROFIL */
+        #profil {
+            background-color: #f4f6f9;
+        }
+
+        /* KONTAK */
+        #kontak {
+            background-color: #f4f6f9;
+        }
+
+        .highlight {
+            color: #121313;
+            font-weight: bold;
+        }
+
+        /* FORM */
+        .form-group {
+            margin-bottom: 10px;
+        }
+
+        input,
+        textarea {
+            width: 100%;
+            padding: 8px;
+            border-radius: 5px;
+            border: 1px solid #ccc;
+        }
+
+        button {
+            background-color: #1abc9c;
+            color: white;
+            padding: 10px;
+            border: none;
+            border-radius: 5px;
+        }
+
+        button:hover {
+            background-color: #16a085;
+        }
+
+        table {
+            width: 100%;
+        }
+
+        td {
+            text-align: center;
+        }
+
+        img {
+            width: 120px;
+            
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <!-- ===== NAVBAR ===== -->
+    <div class="navbar">
+        <a href="#home">Home</a>
+        <a href="#profil">Profil</a>
+        <a href="#kontak">Kontak</a>
+    </div>
+
+    <div class="container">
+
+        <!-- ===== SECTION HOME (EDIT DI SINI) ===== -->
+        <div id="home" class="section">
+            <h1>Selamat Datang di <span class="highlight">Website Saya</span></h1>
+
+            <p>
+                Website ini berisi informasi tentang profil dan kontak saya sebagai mahasiswa informatika.
+            </p>
+        </div>
+
+        <div id="profil" class="section">
+            <h2>Perkenalan</h2><hr>
+            <p>
+               Halo, perkenalkan nama lengkap saya Rendo Yoga Pratama, biasa dipanggil Rendo/Yoga. Saya adalah mahasiswa baru jurusan Teknik Informatika angkatan 2024 di Universitas Sarjanawiyata Tamansiswa. Saya berasal dari Lampung dan memiliki minat besar pada bidang Teknologi.
+            </p>
+
+            <h3>Yang saya pelajari</h3>
+
+            <ul>
+                <li>Mempelajari bahasa pemrograman C++</li>
+                <li>Mempelajari konsep pemrograman menggunakan Java</li>
+                <li>Mempelajari pengelolaan basis data dengan MySQL</li>
+                <li>Mempelajari pembuatan website menggunakan HTML & CSS</li>
+            </ul>
+        </div>
+
+        <!-- ===== SECTION TENTANG SAYA (EDIT DATA DI SINI) ===== -->
+        <div id="profil" class="section">
+            <h2>Tentang Saya</h2><hr>
+
+            <div class="profile-container">
+
+    <!-- FOTO -->
+    <div>
+        <img src="Foto_Saya.jpg" alt="Foto Profil" class="profile-img">
+    </div>
+
+    <!-- DATA -->
+    <div class="profile-data">
+        <p>Nama: <span class="highlight">Rendo Yoga Pratama</span></p>
+        <p>NIM: <span class="highlight">2024018026</span></p>
+        <p>Program Studi: <span class="highlight">Teknik Informatika</span></p>
+        <p>Semester: <span class="highlight">Semester 4</span></p>
+        <p>IPK: <span class="highlight">3.83</span></p>
+    </div>
+
+</div>
+
+            <!-- EDIT HOBI -->
+            <h3>Hobi:</h3>
+            <ul>
+                <li>Ngoding</li>
+                <li>Bermain Game</li>
+                <li>Joging</li>
+            </ul>
+
+            <!-- EDIT KEAHLIAN -->
+            <h3>Keahlian:</h3>
+            <ul>
+                <li>HTML & CSS</li>
+                <li>JavaScript & C++</li>
+                <li>Database MySQL</li>
+            </ul>
+        </div>
+
+        <!-- ===== SECTION KONTAK (EDIT DI SINI) ===== -->
+        <div id="kontak" class="section">
+            <h2>Kontak Saya</h2>
+
+            <form>
+                <div class="form-group">
+                    <label>Nama:</label>
+                    <input type="text" placeholder="Masukkan nama">
+                </div>
+
+                <div class="form-group">
+                    <label>Email:</label>
+                    <input type="email" placeholder="Masukkan email">
+                </div>
+
+                <div class="form-group">
+                    <label>Pesan:</label>
+                    <textarea rows="4" placeholder="Tulis pesan..."></textarea>
+                </div>
+
+                <button type="submit">Kirim</button><hr>
+
+                <div class="sosmed">
+                    <table>
+                        <td>GitHub: Github/Rendo</td>
+                        <td>Email: reygpratama@gmail.com</td>
+                        <td>Instagram: @_rndygp</td>
+                    </table>
+                </div>
+            </form>
+        </div>
+
+    </div>
+
+</body>
+
+</html>
